@@ -87,7 +87,7 @@ For example, every rational parameter in $(-1,1)$ works in (i), while only $0,\p
 \subsection{Earlier work}
 Leader, Russell and Walters \cite[Corollary 2]{LRW} excluded every transcendental $a$. Their more general result excludes almost every cyclic quadrilateral. Eberhard \cite{E} extended the generic obstruction to nonconstant affine maps for $d+2$ points on a sphere in $\R^d$. Theorem~\ref{th:main}(i) completes the parameter test for the kite family. Its positive direction constructs a host using all the embeddings of $\Q(a)$ at once.
 
-The coloring question for these kites has a different answer. Every cyclic quadrilateral is Ramsey by \cite[Section 7]{OAI}, which also settles \cite[Conjecture 3]{LRW} negatively. P\'alv\"olgyi \cite[Appendix H]{P1} studies obstacles to controlling the radius for the transcendental kites. The radius theorem of \cite[Theorem 1.1]{P2} concerns monochromatic copies on spheres of radius strictly larger than the intrinsic radius. Here we ask for a single orbit of a finite group and, in part~(ii), for equality of the radii.
+The coloring question for these kites has a different answer. Every cyclic quadrilateral is Ramsey by \cite[Corollaries 7.4--7.5]{OAI}, which also settles \cite[Conjecture 3]{LRW} negatively. P\'alv\"olgyi \cite[Appendix H]{P1} studies obstacles to controlling the radius for the transcendental kites. The radius theorem of \cite[Theorem 1.1]{P2} concerns monochromatic copies on spheres of radius strictly larger than the intrinsic radius. Here we ask for a single orbit of a finite group and, in part~(ii), for equality of the radii.
 
 \section{Permutation orbits and the necessary conditions}
 We write $r,l,u,d$ for images of the four points. Their affine relation is
@@ -178,6 +178,8 @@ Then $C'\mathbf1=\mathbf1$, $C'V'=Z'$. Also $\mathbf1^{\mathsf T} E'=0$ since $\
 Take $V'$ rational and close enough that the paired points remain distinct. Then $Z'$ is rational as well. The linear equations on $C'$ have rational coefficients, so rational solutions are dense in the real solution space by Gaussian elimination. Choose a strictly positive rational solution $C$. The rows of $V'$ are now elements $s_j$ of $F$ in the given basis. Evaluation in the original real embedding gives precisely \eqref{eq:mix}, with distinct paired entries by injectivity. Lemma~\ref{lem:mix} proves sufficiency in~(i).
 
 \section{Constructing a host of radius one}
+Speyer \cite{Speyer} showed that an algebraic integer whose conjugates all have modulus less than two is an eigenvalue of a sum of two permutation matrices. This is the spectral realization underlying part~\textup{(ii)}. We adapt his lattice and stationary-weight construction to produce the four columns directly, with the antipodal and orthogonality conditions needed for the metric embedding.
+
 Suppose $\lambda=2a$ is an algebraic integer and all conjugates of $a$ have modulus less than one. In the same real product of embedding spaces, $\Lambda=\Z[\lambda]$ is a full lattice. Indeed, the powers from $1$ through $\lambda^{m-1}$ form an integral basis of this order, and their embedding matrix is invertible by the Vandermonde determinant. Use the Euclidean product norm. Multiplication by $a$ has operator norm $q<1$.
 
 For each $t\in\Lambda$ there are nonzero $x_t,y_t\in\Lambda$ such that
@@ -213,9 +215,10 @@ They satisfy $3(u+d)=4r+2l$ and $(r-l)\cdot(u-d)=0$. Each has squared norm $22$,
 \begin{thebibliography}{9}
 \bibitem{E} S. Eberhard. Almost all sets of $d+2$ points on the $(d-1)$-sphere are not subtransitive. \emph{Mathematika} \textbf{59} (2013), 267--268. \doi{10.1112/S0025579313000053}.
 \bibitem{LRW} I. Leader, P. A. Russell and M. Walters. Transitive sets and cyclic quadrilaterals. \emph{J. Combin.} \textbf{2} (2011), 457--462. \doi{10.4310/JOC.2011.v2.n3.a6}.
-\bibitem{OAI} OpenAI. A classification of finite Euclidean Ramsey configurations. \href{https://github.com/openai/math/tree/main/preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026}{OpenAI Math Release, result 172} (23 September 2026).
+\bibitem{OAI} OpenAI. A classification of finite Euclidean Ramsey configurations. \href{https://github.com/openai/math/blob/main/preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/paper.pdf}{OpenAI Math Release, result 172} (23 September 2026).
 \bibitem{P1} D. P\'alv\"olgyi. A nearcircumsphere-Ramsey theorem for solvable transitive configurations. Preprint (2026), \arx{2608.10865}.
 \bibitem{P2} D. P\'alv\"olgyi. Transitive sets and Graham's radius conjecture. \href{https://hexagonmath.org/pdf/2611.00890v1}{Hexagon 2611.00890} (22 November 2026).
+\bibitem{Speyer} D. E. Speyer. Answer to \emph{Tell me an algebraic integer that isn't an eigenvalue of the sum of two permutations}. \href{https://mathoverflow.net/questions/263885/tell-me-an-algebraic-integer-that-isnt-an-eigenvalue-of-the-sum-of-two-permutat/264035\#264035}{MathOverflow, answer 264035} (8 March 2017).
 \end{thebibliography}
 \endgroup
 \end{document}
